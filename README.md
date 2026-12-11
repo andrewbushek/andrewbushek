@@ -6,9 +6,12 @@ I run finance operations and write the software behind them, so I spend my time 
 
 I am VP of Finance at [Haystack](https://www.haystackteam.com) - the whole finance team at a PE-backed B2B SaaS company. I built the finance tools with Claude Code.
 
-- [Portfolio site](https://andrewbushek.github.io) has the dashboards and my background.
-- [Finance portfolio](https://github.com/andrewbushek/portfolio) has walkthroughs of AR aging, a 13-week cash forecast, LTV/CAC working papers, and team planning with an MCP assistant.
-- [Household finance demo](https://github.com/andrewbushek/household-finance-demo) is a browser-only app for shared expenses, income-based splits, and multi-currency trips.
+- [Portfolio site](https://bushek.ai/#work) has project screens and my background.
+- [Finance portfolio](https://github.com/andrewbushek/portfolio) covers AR aging, a 13-week cash forecast, LTV/CAC, department budget tracking, and commission approvals inside Claude.
+- [Daños y Gastos](https://github.com/andrewbushek/portfolio#household-finance) shows how two people split expenses, convert currencies, and trace their balance back to the last payment. [Try the browser demo](https://andrewbushek.github.io/household-finance-demo/).
+- [Training Lab](https://bushek.ai/training-lab/) pairs Garmin data with a morning brief, a Sunday review, and a training plan I can adjust by voice.
+
+[![Department budget tracking with published actuals and a vendor-level variance breakdown](https://raw.githubusercontent.com/andrewbushek/portfolio/main/screenshots/planning-tracking.png)](https://github.com/andrewbushek/portfolio#team-planning)
 
 All demo data is fictional. Day-to-day Haystack work is on [@andrewbushek-blip](https://github.com/andrewbushek-blip).
 
